@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "nookcafexbar-d4f59"
+  },
+  "targets": {
+    "nookcafexbar-d4f59": {
+      "hosting": {
+        "nookcafexbar-cm": [
+          "nookcafexbar-cm"
+        ]
+      }
+    }
+  }
+}
