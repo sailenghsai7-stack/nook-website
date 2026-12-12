@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "target: "nookcafexbar-cm",
+    "target": "nookcafexbar-cm",
     "public": "public",
     "ignore": [
       "firebase.json",
